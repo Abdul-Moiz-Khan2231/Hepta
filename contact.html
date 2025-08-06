@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Hepta</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #f9f9f9;
+    }
+
+    .hamburger {
+      font-size: 30px;
+      cursor: pointer;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1100;
+      color: #ffffff;
+    }
+
+    .sidebar {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #343a40;
+      overflow-x: hidden;
+      transition: 0.3s;
+      z-index: 1000;
+      padding-top: 60px;
+    }
+
+    .sidebar a {
+      padding: 15px 25px;
+      text-decoration: none;
+      font-size: 18px;
+      color: #fff;
+      display: block;
+      transition: 0.2s;
+    }
+
+    .sidebar a:hover {
+      background-color: #e70c0cad;
+    }
+
+    .sidebar .closebtn {
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      font-size: 36px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .contact-form-box,
+    .contact-info-box {
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      padding: 25px;
+      background-color: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .contact-form-box:hover,
+    .contact-info-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .form-control:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+    }
+
+    .btn-primary {
+      background-color: #007bff;
+      border: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
+
+    .map-responsive iframe {
+      border-radius: 10px;
+    }
+
+    h1, h4 {
+      color: #333;
+    }
+
+
+    .hero-wrap {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-wrap .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-wrap h1 {
+      position: relative;
+      color: #fff;
+      z-index: 2;
+      font-size: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="hamburger" onclick="openSidebar()">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div id="mySidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">&times;</a>
+    <a href="index.html">Home</a>
+    <a href="hotel.html">Hotels</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+  <section class="hero-wrap" style="background-image: url('images/bg_contact.jpg');">
+    <div class="overlay"></div>
+    <h1>Contact Us</h1>
+  </section>
+
+
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-6 mb-4 contact-form-box">
+        <form>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Enter your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+      <div class="col-md-6 contact-info-box">
+        <h4>Get in Touch</h4>
+        <p><strong>Address:</strong> Old Queen Street, London, United Kingdom</p>
+        <p><strong>Email:</strong> travel@hepta.com</p>
+        <p><strong>Phone:</strong> +158 564 2749</p>
+        <div class="map-responsive">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18..." width="100%" height="300" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+  <p>&copy; 2025 Hepta Travels. All rights reserved. |
+    <a href="terms.html" style="color:#ffc107;">Terms</a> |
+    <a href="privacy.html" style="color:#ffc107;">Privacy</a>
+  </p>
+</footer>
+
+  <script>
+    function openSidebar() {
+      document.getElementById("mySidebar").style.width = "250px";
+      document.querySelector(".hamburger").style.display = "none";
+    }
+
+    function closeSidebar() {
+      document.getElementById("mySidebar").style.width = "0";
+      document.querySelector(".hamburger").style.display = "block";
+    }
+  </script>
+</body>
+</html>

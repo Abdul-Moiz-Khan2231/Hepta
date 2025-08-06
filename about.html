@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Hepta</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    .main-background {
+      background: url('images/bg_full_about.jpg') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      padding: 60px 0;
+    }
+
+    .content-overlay {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .hamburger {
+      font-size: 30px;
+      cursor: pointer;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1100;
+      color: #ffffff;
+    }
+
+    .sidebar {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #343a40;
+      overflow-x: hidden;
+      transition: 0.3s;
+      z-index: 1000;
+      padding-top: 60px;
+    }
+
+    .sidebar a {
+      padding: 15px 25px;
+      text-decoration: none;
+      font-size: 18px;
+      color: #fff;
+      display: block;
+      transition: 0.2s;
+    }
+
+    .sidebar a:hover {
+      background-color: #e70c0cad;
+    }
+
+    .sidebar .closebtn {
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      font-size: 36px;
+    }
+
+    footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px 0;
+  text-align: center; /* <-- Center the text */
+}
+
+
+    .rounded-circle {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .about-hero {
+      background: url('images/about-banner.jpg') center center/cover no-repeat;
+      height: 500px;
+      position: relative;
+    }
+
+    .about-hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    .about-hero .overlay-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+    .img-fluid {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hamburger" id="hamburgerIcon" onclick="openSidebar()">&#9776;</div>
+
+  <div id="sidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">&times;</a>
+    <a href="index.html">Home</a>
+    <a href="hotel.html">Hotels</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+  <div class="about-hero text-center d-flex align-items-center justify-content-center">
+    <div class="overlay-content">
+      <h1 class="mb-3" data-aos="fade-up" data-aos-delay="100">About Us</h1>
+      <p class="lead" data-aos="fade-up" data-aos-delay="200">Hepta Travels is your trusted partner in creating unforgettable journeys around the globe.</p>
+    </div>
+  </div>
+
+  <div class="main-background">
+    <div class="container content-overlay">
+
+      <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+        <h2 class="mb-3">Explore With Us</h2>
+        <p>We provide unique travel experiences tailored to your interests, whether you seek adventure, relaxation, or cultural immersion.</p>
+      </div>
+
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="col-md-4">
+          <h4>Our Mission</h4>
+          <p>To inspire and enable people to explore the world through personalized, high-quality travel services.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>What We Offer</h4>
+          <p>From luxurious resorts to adventure tours, we cater to every type of traveler with curated packages.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>Why Choose Us?</h4>
+          <p>24/7 support, expert planning, and a passionate team dedicated to your travel dreams.</p>
+        </div>
+      </div>
+
+      <div class="text-center mb-4" data-aos="fade-up" data-aos-delay="300">
+        <h2>Meet Our Team</h2>
+      </div>
+      <div class="row text-center mb-5" data-aos="fade-up" data-aos-delay="400">
+        <div class="col-md-4">
+          <img src="images/team1.jpg" alt="Team Member 1" class="img-fluid rounded-circle mb-3" />
+          <h5>Emily Johnson</h5>
+          <p>CEO & Founder</p>
+        </div>
+        <div class="col-md-4">
+          <img src="images/team2.jpg" alt="Team Member 2" class="img-fluid rounded-circle mb-3" />
+          <h5>Michael Smith</h5>
+          <p>Travel Director</p>
+        </div>
+        <div class="col-md-4">
+          <img src="images/team3.jpg" alt="Team Member 3" class="img-fluid rounded-circle mb-3" />
+          <h5>Jessica Williams</h5>
+          <p>Experience Manager</p>
+        </div>
+      </div>
+
+      <div class="text-center mb-4" data-aos="fade-up" data-aos-delay="500">
+        <h2>Gallery</h2>
+      </div>
+      <div class="row mb-5" data-aos="fade-up" data-aos-delay="600">
+        <div class="col-md-4">
+          <img src="images/travel1.jpg" alt="Beach" class="img-fluid rounded mb-3 shadow-sm" />
+        </div>
+        <div class="col-md-4">
+          <img src="images/travel2.jpg" alt="Mountains" class="img-fluid rounded mb-3 shadow-sm" />
+        </div>
+        <div class="col-md-4">
+          <img src="images/travel3.jpg" alt="City" class="img-fluid rounded mb-3 shadow-sm" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+
+     <p>&copy; 2025 Hepta Travels. All rights reserved. |
+      <a href="terms.html" style="color:#ffc107;">Terms</a> |
+      <a href="privacy.html" style="color:#ffc107;">Privacy</a>
+  </p>
+
+</footer>
+
+  <script>
+    function openSidebar() {
+      document.getElementById("sidebar").style.width = "250px";
+      document.getElementById("hamburgerIcon").style.display = "none";
+    }
+
+    function closeSidebar() {
+      document.getElementById("sidebar").style.width = "0";
+      document.getElementById("hamburgerIcon").style.display = "block";
+    }
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+</body>
+</html>
